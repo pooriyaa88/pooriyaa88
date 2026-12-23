@@ -8,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pooriya-abdollahi/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/velorinvpn)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/velorin_vpn)
 
 </div>
 
@@ -49,5 +50,6 @@ My background is in **Python** and **front-end development**, with hands-on expe
 <div align="center">
 
 **VELORIN Technologies** — *Founded by Pooriya*
+<br>Telegram: [@Pooriyaa88](https://t.me/Pooriyaa88)
 
 </div>
