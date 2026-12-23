@@ -76,6 +76,10 @@ My background is in **Python** and **front-end development**, with hands-on expe
 **VELORIN Technologies** — *Founded by Pooriya*
 <br>Telegram: [@Pooriyaa88](https://t.me/Pooriyaa88)
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/pooriyaa88/pooriyaa88/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F6BFF,50:12306E,100:0A0F1E&height=110&section=footer" width="100%"/>
 
 </div>
