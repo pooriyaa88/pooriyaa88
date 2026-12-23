@@ -60,8 +60,6 @@ My background is in **Python** and **front-end development**, with hands-on expe
 
 <img src="https://streak-stats.demolab.com?user=pooriyaa88&theme=tokyonight&hide_border=true&background=0A0F1E&ring=2F6BFF&fire=22D3EE&currStreakLabel=22D3EE" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=pooriyaa88&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%"/>
-
 </div>
 
 ## 🎯 Focus areas
